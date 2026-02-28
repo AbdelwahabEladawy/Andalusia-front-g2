@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Swanky+and+Moo+Moo&display=swap" rel="stylesheet">
+    <title>Product managment system</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+    <!-- start form  -->
+    <div class="container text-center">
+
+        <h1 class=" mt-3 border-bottom pb-2 ">Product managment system</h1>
+<!-- product  name -->
+<!-- product price  -->
+<!-- product category -->
+<!-- product description -->
+<!-- product image -->
+
+<div class="form-floating mb-3 mt-4">
+    <input type="text" class="form-control" id="productName" placeholder="Product Name" value="">
+    <label for="productName">Product Name </label>
+    <span class=" text-danger d-none " id="pnError">please enter valid product name </span>
+</div>
+
+<div class="form-floating mb-3 mt-4">
+    <input type="number" class="form-control" id="productPrice" placeholder="Product price" value="">
+    <label for="productPrice">Product price </label>
+</div>
+
+<div class="form-floating">
+    <select class="form-select" id="productCategory" aria-label="Floating label select example">
+        <option disabled selected>Open this select menu</option>
+        <option value="tv">tv</option>
+        <option value="laptop">laptop</option>
+        <option value="mobile">mobile</option>
+    </select>
+    <label for="productCategory">select category</label>
+</div>
+    
+
+
+<div class="form-floating">
+    <textarea class="form-control mt-3 "  placeholder="Leave a comment here" id="productDescription"></textarea>
+    <label for="productDescription">product description</label>
+</div>
+
+
+<div class="mb-3">
+    <input class="form-control mt-3 form-control-sm" id="productImage" type="file" >
+</div>
+
+
+
+<button type="button" class="btn-info btn " id="add-btn" onclick="createProduct()">submit</button>
+
+<button type="button" class="btn-warning btn d-none" id="update-btn" onclick="updateProduct()">Update</button>
+
+
+    </div>
+    
+
+<!-- end form -->
+
+<!-- search input -->
+
+<div class="container text-center mt-5">
+    <input class="form-control  m-auto" id="searchInput" type="search" placeholder="Search" aria-label="Search" onkeyup="searchProduct()">
+</div>
+
+<table class="table text-center mt-5">
+    <thead>
+        <tr>
+            <th scope="col">id</th>
+            <th scope="col">productName</th>
+            <th scope="col">productPrice</th>
+            <th scope="col">productCategory</th>
+            <th scope="col">productDescription</th>
+            <th scope="col">productImage</th>
+            <th>Update</th>
+            <th>Delete</th>
+     
+        </tr>
+    </thead>
+    <tbody id="productBody" >
+    </tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
